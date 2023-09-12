@@ -1,4 +1,4 @@
-#Bem‐vindo ao Wiki do Projeto de Sistema de Gestão de Tarefas e Projetos!
+# Bem‐vindo ao Wiki do Projeto de Sistema de Gestão de Tarefas e Projetos!
 
 Olá, desenvolvedor(a) e entusiasta! Este é o repositório oficial do projeto final da disciplina de Tecnologia em Desenvolvimento de Software. Aqui, estamos trabalhando para criar uma solução tecnológica completa que revolucione a maneira como tarefas e projetos são gerenciados, elevando a eficiência e a colaboração.
 
