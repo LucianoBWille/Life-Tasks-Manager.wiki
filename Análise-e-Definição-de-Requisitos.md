@@ -31,6 +31,7 @@ O Diagrama de Classes é uma representação visual das classes em um sistema e 
 - **Classe Projeto**: 
   - Propriedades: titulo (string), descrição (string), due-date (date time), projeto_pai (int), projetos_filhos (lista int), tarefas_filhas (lista int), metas (lista int), colaboradores (lista int). 
   - Métodos: BuscarProjetosFilhos(), BuscarTarefasFilhas(), TransformarEmTarefa().
+
 ... [e assim por diante para as outras classes e suas propriedades/métodos]
 
 ## Diagrama de Atividades
