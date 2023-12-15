@@ -33,6 +33,7 @@ O Diagrama de Classes é uma representação visual das classes em um sistema e 
   - Métodos: BuscarProjetosFilhos(), BuscarTarefasFilhas(), TransformarEmTarefa().
 
 ... [e assim por diante para as outras classes e suas propriedades/métodos]
+![image](https://github.com/LucianoBWille/Life-Tasks-Manager/assets/52546153/75b83316-9721-46f3-8bab-fb39342aa32c)
 
 ## Diagrama de Atividades
 
